@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid": "s001", "query": "CSE 4116 lab assessment date and room", "user_role": "student", "relevant": ["IIT-2026-096"], "slice": "course_code"}
+{"qid": "s002", "query": "PGDSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "table"}
+{"qid": "s003", "query": "library late fee per day", "user_role": "student", "relevant": ["IIT-2026-098"], "slice": "english"}
+{"qid": "s004", "query": "উত্তরা রুটের বাস কয়টায় ছাড়ে", "user_role": "student", "relevant": ["IIT-2026-103"], "slice": "bangla"}
+{"qid": "s005", "query": "গ্রন্থাগার খোলার সময়সূচি", "user_role": "student", "relevant": ["IIT-2026-023", "IIT-2026-028", "IIT-2026-033", "IIT-2026-041", "IIT-2026-043", "IIT-2026-077", "IIT-2026-138", "IIT-2026-170"], "slice": "bangla→english"}
+{"qid": "s006", "query": "SPL-3 demo video submission deadline", "user_role": "student", "relevant": ["IIT-2026-112"], "slice": "english"}
+{"qid": "s007", "query": "মিরপুর বাস টিএসসি থেকে কয়টায় ছাড়ে", "user_role": "student", "relevant": ["IIT-2026-103"], "slice": "bangla"}
+{"qid": "s008", "query": "re-evaluation fee per course", "user_role": "student", "relevant": ["IIT-2026-110"], "slice": "english"}
+{"qid": "s009", "query": "CSE 4103 midterm date", "user_role": "student", "relevant": ["IIT-2026-088"], "slice": "stale"}
+{"qid": "s010", "query": "7th semester final exam form fillup date", "user_role": "student", "relevant": ["IIT-2026-130"], "slice": "date"}
